@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:38:12.605142+00:00",
+  "updated_at": "2026-12-03T19:03:36.544446+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -54,8 +54,8 @@
       "product_en": "Aoarashi",
       "sku": "1F23100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-03T13:30:01.746475+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-03T19:03:36.544261+00:00"
     },
     "16950": {
       "product_zh": "青嵐",
