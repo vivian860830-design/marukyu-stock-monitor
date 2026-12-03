@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T19:03:36.544446+00:00",
+  "updated_at": "2026-12-03T23:59:16.081137+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
       "product_en": "Unkaku",
       "sku": "1141020C1",
       "size": "20g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-03T13:30:01.746564+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-03T23:59:16.081001+00:00"
     },
     "16921": {
       "product_zh": "雲鶴",
@@ -126,8 +126,8 @@
       "product_en": "Eiju",
       "sku": "1131040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-03T13:30:01.746515+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-03T23:59:16.080967+00:00"
     },
     "16943": {
       "product_zh": "五十鈴",
