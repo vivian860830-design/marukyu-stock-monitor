@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T03:28:48.396491+00:00",
+  "updated_at": "2026-12-03T13:30:01.746699+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
       "product_en": "Unkaku",
       "sku": "1141020C1",
       "size": "20g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-27T01:59:15.700613+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-03T13:30:01.746564+00:00"
     },
     "16921": {
       "product_zh": "雲鶴",
@@ -54,8 +54,8 @@
       "product_en": "Aoarashi",
       "sku": "1F23100C6",
       "size": "100g bag",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-25T07:28:46.374566+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-03T13:30:01.746475+00:00"
     },
     "16950": {
       "product_zh": "青嵐",
@@ -126,16 +126,16 @@
       "product_en": "Eiju",
       "sku": "1131040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-25T17:01:07.043575+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-03T13:30:01.746515+00:00"
     },
     "16943": {
       "product_zh": "五十鈴",
       "product_en": "Isuzu",
       "sku": "1191040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-27T06:59:23.460320+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-03T13:30:01.746522+00:00"
     },
     "16944": {
       "product_zh": "五十鈴",
@@ -174,8 +174,8 @@
       "product_en": "Kinrin",
       "sku": "1151040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-25T11:28:53.566703+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-03T13:30:01.746529+00:00"
     },
     "16926": {
       "product_zh": "金輪",
@@ -262,8 +262,8 @@
       "product_en": "Wako",
       "sku": "1161040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-25T09:58:54.810921+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-03T13:30:01.746574+00:00"
     },
     "16930": {
       "product_zh": "和光",
@@ -330,9 +330,9 @@
       "observed_at": "2026-09-24T05:43:03.843238+00:00"
     }
   },
-  "session_alert_sent_at": "2026-11-30T03:28:48.396321+00:00",
+  "session_alert_sent_at": null,
   "taiwan_shipping": {
-    "status": "AVAILABLE",
-    "observed_at": "2026-11-27T04:28:59.384826+00:00"
+    "status": "UNAVAILABLE",
+    "observed_at": "2026-12-03T13:30:01.746597+00:00"
   }
 }
