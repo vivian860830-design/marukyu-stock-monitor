@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:58:53.752457+00:00",
+  "updated_at": "2026-12-04T07:58:57.351367+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -14,8 +14,8 @@
       "product_en": "Unkaku",
       "sku": "1141040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666655+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351196+00:00"
     },
     "16922": {
       "product_zh": "雲鶴",
@@ -38,8 +38,8 @@
       "product_en": "Aoarashi",
       "sku": "11A1040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666557+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351127+00:00"
     },
     "16948": {
       "product_zh": "青嵐",
@@ -54,8 +54,8 @@
       "product_en": "Aoarashi",
       "sku": "1F23100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666557+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351127+00:00"
     },
     "16950": {
       "product_zh": "青嵐",
@@ -70,8 +70,8 @@
       "product_en": "Chigi no Shiro",
       "sku": "1181040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666584+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351147+00:00"
     },
     "16940": {
       "product_zh": "千木の白",
@@ -134,8 +134,8 @@
       "product_en": "Isuzu",
       "sku": "1191040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666614+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351169+00:00"
     },
     "16944": {
       "product_zh": "五十鈴",
@@ -278,8 +278,8 @@
       "product_en": "Wako",
       "sku": "1161100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666683+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351215+00:00"
     },
     "16932": {
       "product_zh": "和光",
@@ -310,8 +310,8 @@
       "product_en": "Yugen",
       "sku": "1171100C1",
       "size": "100g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666698+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T07:58:57.351225+00:00"
     },
     "16936": {
       "product_zh": "又玄",
