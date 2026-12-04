@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T07:58:57.351367+00:00",
+  "updated_at": "2026-12-04T08:59:00.388050+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
       "product_en": "Unkaku",
       "sku": "1141020C1",
       "size": "20g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666655+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T08:59:00.387819+00:00"
     },
     "16921": {
       "product_zh": "雲鶴",
@@ -182,8 +182,8 @@
       "product_en": "Kinrin",
       "sku": "1151100C1",
       "size": "100g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666624+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T08:59:00.387778+00:00"
     },
     "16927": {
       "product_zh": "金輪",
