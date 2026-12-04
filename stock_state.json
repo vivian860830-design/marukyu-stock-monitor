@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:59:18.738545+00:00",
+  "updated_at": "2026-12-04T10:14:26.081168+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -70,8 +70,8 @@
       "product_en": "Chigi no Shiro",
       "sku": "1181040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T09:59:18.738229+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T10:14:26.080947+00:00"
     },
     "16940": {
       "product_zh": "千木の白",
@@ -126,8 +126,8 @@
       "product_en": "Eiju",
       "sku": "1131040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666606+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T10:14:26.080962+00:00"
     },
     "16943": {
       "product_zh": "五十鈴",
@@ -278,8 +278,8 @@
       "product_en": "Wako",
       "sku": "1161100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T09:59:18.738317+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-04T10:14:26.081017+00:00"
     },
     "16932": {
       "product_zh": "和光",
