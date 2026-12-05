@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:29:16.279967+00:00",
+  "updated_at": "2026-12-05T04:28:51.477505+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -102,8 +102,8 @@
       "product_en": "Choan",
       "sku": "1121020C1",
       "size": "20g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-04T06:34:47.666597+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-05T04:28:51.477323+00:00"
     },
     "16916": {
       "product_zh": "長安",
