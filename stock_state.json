@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T06:58:46.496833+00:00",
+  "updated_at": "2026-12-06T07:27:38.598800+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -328,6 +328,22 @@
       "size": "200g can",
       "status": "SOLD_OUT",
       "observed_at": "2026-09-24T05:43:03.843238+00:00"
+    },
+    "16854": {
+      "product_zh": "聖夜の白",
+      "product_en": "Seiya no Shiro",
+      "sku": "1D48020C1",
+      "size": "20g can",
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-06T07:27:38.598482+00:00"
+    },
+    "16855": {
+      "product_zh": "聖夜の白",
+      "product_en": "Seiya no Shiro",
+      "sku": "1D48040C1",
+      "size": "40g can",
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-06T07:27:38.598482+00:00"
     }
   },
   "session_alert_sent_at": null,
