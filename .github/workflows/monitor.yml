@@ -13,7 +13,7 @@ on:
     # and recommends scheduling at a different minute. Observed on this repo
     # 2026-10-29/30: gaps of 3-7 hours between scheduled runs instead of 30
     # minutes. The new minutes are NOT guaranteed to fix that (scheduling is
-    # best-effort). Each run is 12 independent jobs (one per product) plus
+    # best-effort). Each run is one independent job per product plus
     # one capture-taiwan job and one aggregate job.
     - cron: '7,37 * * * *'
 
@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        slug: [unkaku, choan, eiju, kinrin, chigi-no-shiro, isuzu, aoarashi, kiwami-choan, wako, tenju, yugen, wakatake]
+        slug: [unkaku, choan, eiju, kinrin, chigi-no-shiro, isuzu, aoarashi, kiwami-choan, wako, tenju, yugen, wakatake, seiya-no-shiro]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
