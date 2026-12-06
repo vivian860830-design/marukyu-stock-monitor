@@ -1,7 +1,16 @@
-"""Single source of truth for the 12 products, shared by capture_one.py
+"""Single source of truth for the monitored products, shared by capture_one.py
 (one product per GitHub Actions matrix job) and aggregate.py (the
-downstream job that merges all 12 results). `slug` must match the matrix
-value in monitor.yml and the artifact name each capture job uploads."""
+downstream job that merges all the results). `slug` must match the matrix
+value in monitor.yml and the artifact name each capture job uploads.
+
+Adding a product = one new entry here + the same slug in monitor.yml's
+`capture` matrix. Nothing else is product-specific.
+
+NOTE (2026-11): "seiya-no-shiro" is the Christmas Limited Edition Matcha
+Seiya no Shiro (聖夜の白); the product page says it is only available until
+Christmas Day, so after the season the page may disappear. That reads as
+UNKNOWN (never overwrites state, never notifies); remove the entry then.
+"""
 
 PRODUCTS = [
     {"slug": "unkaku", "zh": "雲鶴", "en": "Unkaku", "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1141020c1"},
@@ -16,6 +25,7 @@ PRODUCTS = [
     {"slug": "tenju", "zh": "天授", "en": "Tenju", "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1111020c1"},
     {"slug": "yugen", "zh": "又玄", "en": "Yugen", "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1171020c1"},
     {"slug": "wakatake", "zh": "若竹", "en": "Wakatake", "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/11b1100c1"},
+    {"slug": "seiya-no-shiro", "zh": "聖夜の白", "en": "Seiya no Shiro", "url": "https://www.marukyu-koyamaen.co.jp/english/shop/products/1d48020c1"},
 ]
 
 SLUGS = [p["slug"] for p in PRODUCTS]
