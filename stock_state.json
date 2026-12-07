@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:36:23.367276+00:00",
+  "updated_at": "2026-12-07T20:32:12.183700+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -134,8 +134,8 @@
       "product_en": "Isuzu",
       "sku": "1191040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555685+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-07T20:32:12.183546+00:00"
     },
     "16944": {
       "product_zh": "五十鈴",
