@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:58:54.955342+00:00",
+  "updated_at": "2026-12-07T02:28:56.555885+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -14,8 +14,8 @@
       "product_en": "Unkaku",
       "sku": "1141040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T07:58:57.351196+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555733+00:00"
     },
     "16922": {
       "product_zh": "雲鶴",
@@ -38,8 +38,8 @@
       "product_en": "Aoarashi",
       "sku": "11A1040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T07:58:57.351127+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555628+00:00"
     },
     "16948": {
       "product_zh": "青嵐",
@@ -54,8 +54,8 @@
       "product_en": "Aoarashi",
       "sku": "1F23100C6",
       "size": "100g bag",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T07:58:57.351127+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555628+00:00"
     },
     "16950": {
       "product_zh": "青嵐",
@@ -86,8 +86,8 @@
       "product_en": "Chigi no Shiro",
       "sku": "1181100C6",
       "size": "100g bag",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-25T06:59:20.850211+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555657+00:00"
     },
     "16942": {
       "product_zh": "千木の白",
@@ -118,8 +118,8 @@
       "product_en": "Eiju",
       "sku": "1131020C1",
       "size": "20g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-27T22:58:50.845458+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555676+00:00"
     },
     "16918": {
       "product_zh": "永寿",
@@ -134,8 +134,8 @@
       "product_en": "Isuzu",
       "sku": "1191040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T07:58:57.351169+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555685+00:00"
     },
     "16944": {
       "product_zh": "五十鈴",
@@ -150,8 +150,8 @@
       "product_en": "Isuzu",
       "sku": "1F43100C6",
       "size": "100g bag",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T06:58:53.752307+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555685+00:00"
     },
     "16946": {
       "product_zh": "五十鈴",
@@ -182,8 +182,8 @@
       "product_en": "Kinrin",
       "sku": "1151100C1",
       "size": "100g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T08:59:00.387778+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555694+00:00"
     },
     "16927": {
       "product_zh": "金輪",
@@ -238,8 +238,8 @@
       "product_en": "Wakatake",
       "sku": "1B27100C6",
       "size": "100g bag",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-04T11:29:16.279807+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555743+00:00"
     },
     "17633": {
       "product_zh": "若竹",
@@ -270,8 +270,8 @@
       "product_en": "Wako",
       "sku": "1161100C1",
       "size": "100g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-24T04:35:26.359262+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555751+00:00"
     },
     "16931": {
       "product_zh": "和光",
@@ -302,8 +302,8 @@
       "product_en": "Yugen",
       "sku": "1171040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-11-24T16:29:03.117888+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555759+00:00"
     },
     "16935": {
       "product_zh": "又玄",
@@ -334,16 +334,16 @@
       "product_en": "Seiya no Shiro",
       "sku": "1D48020C1",
       "size": "20g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-06T07:27:38.598482+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555712+00:00"
     },
     "16855": {
       "product_zh": "聖夜の白",
       "product_en": "Seiya no Shiro",
       "sku": "1D48040C1",
       "size": "40g can",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-06T07:27:38.598482+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-07T02:28:56.555712+00:00"
     }
   },
   "session_alert_sent_at": null,
