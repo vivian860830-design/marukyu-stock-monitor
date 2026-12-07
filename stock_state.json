@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:28:57.094645+00:00",
+  "updated_at": "2026-12-07T03:59:15.961125+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -270,8 +270,8 @@
       "product_en": "Wako",
       "sku": "1161100C1",
       "size": "100g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555751+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-07T03:59:15.960934+00:00"
     },
     "16931": {
       "product_zh": "和光",
