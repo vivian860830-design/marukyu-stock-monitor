@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:59:15.961125+00:00",
+  "updated_at": "2026-12-07T04:58:54.927151+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -86,8 +86,8 @@
       "product_en": "Chigi no Shiro",
       "sku": "1181100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555657+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-07T04:58:54.926786+00:00"
     },
     "16942": {
       "product_zh": "千木の白",
@@ -150,8 +150,8 @@
       "product_en": "Isuzu",
       "sku": "1F43100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555685+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-07T04:58:54.926824+00:00"
     },
     "16946": {
       "product_zh": "五十鈴",
