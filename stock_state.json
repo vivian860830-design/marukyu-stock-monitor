@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:29:15.501605+00:00",
+  "updated_at": "2026-12-08T07:59:01.315792+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -238,8 +238,8 @@
       "product_en": "Wakatake",
       "sku": "1B27100C6",
       "size": "100g bag",
-      "status": "SOLD_OUT",
-      "observed_at": "2026-12-08T00:29:15.501359+00:00"
+      "status": "AVAILABLE",
+      "observed_at": "2026-12-08T07:59:01.315531+00:00"
     },
     "17633": {
       "product_zh": "若竹",
