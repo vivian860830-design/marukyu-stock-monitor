@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:32:12.183700+00:00",
+  "updated_at": "2026-12-08T00:29:15.501605+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -38,8 +38,8 @@
       "product_en": "Aoarashi",
       "sku": "11A1040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555628+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-08T00:29:15.501190+00:00"
     },
     "16948": {
       "product_zh": "青嵐",
@@ -118,8 +118,8 @@
       "product_en": "Eiju",
       "sku": "1131020C1",
       "size": "20g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555676+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-08T00:29:15.501247+00:00"
     },
     "16918": {
       "product_zh": "永寿",
@@ -238,8 +238,8 @@
       "product_en": "Wakatake",
       "sku": "1B27100C6",
       "size": "100g bag",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555743+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-08T00:29:15.501359+00:00"
     },
     "17633": {
       "product_zh": "若竹",
@@ -302,8 +302,8 @@
       "product_en": "Yugen",
       "sku": "1171040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-07T02:28:56.555759+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-08T00:29:15.501394+00:00"
     },
     "16935": {
       "product_zh": "又玄",
