@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:58:52.256646+00:00",
+  "updated_at": "2026-12-08T13:29:12.064627+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -346,7 +346,7 @@
       "observed_at": "2026-12-07T03:28:57.094448+00:00"
     }
   },
-  "session_alert_sent_at": null,
+  "session_alert_sent_at": "2026-12-08T13:29:12.064418+00:00",
   "taiwan_shipping": {
     "status": "UNAVAILABLE",
     "observed_at": "2026-12-03T13:30:01.746597+00:00"
