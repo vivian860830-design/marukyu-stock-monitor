@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:29:06.528001+00:00",
+  "updated_at": "2026-12-08T09:58:52.256646+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -334,8 +334,8 @@
       "product_en": "Seiya no Shiro",
       "sku": "1D48020C1",
       "size": "20g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-08T08:29:06.527881+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-08T09:58:52.256364+00:00"
     },
     "16855": {
       "product_zh": "聖夜の白",
