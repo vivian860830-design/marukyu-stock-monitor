@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:40:25.315890+00:00",
+  "updated_at": "2026-12-28T03:03:25.179077+00:00",
   "skus": {
     "16920": {
       "product_zh": "雲鶴",
@@ -222,8 +222,8 @@
       "product_en": "Tenju",
       "sku": "1111040C1",
       "size": "40g can",
-      "status": "AVAILABLE",
-      "observed_at": "2026-12-25T17:05:24.332645+00:00"
+      "status": "SOLD_OUT",
+      "observed_at": "2026-12-28T03:03:25.178806+00:00"
     },
     "17640": {
       "product_zh": "若竹",
